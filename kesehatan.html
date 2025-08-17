@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Derajat Kesehatan • UPTD Puskesmas II Jembrana</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header>
+  <img src="assets/img/logo.png" alt="Logo" style="height:60px;float:right">
+  <div class="brand">
+    <h1>UPTD Puskesmas II Jembrana</h1>
+    <p>“Bekerja Profesional dengan CINTA”</p>
+  </div>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="wilayah.html">Gambaran Wilayah</a>
+    <a href="about.html">Profil Puskesmas</a>
+    <a href="kesehatan.html">Derajat Kesehatan</a>
+    <a href="pencapaian.html">Indikator 2024</a>
+    <a href="kontak.html">Kontak</a>
+  </nav>
+</header>
+<main>
+
+<div class="grid grid-2">
+  <div class="card">
+    <h3>Angka Kematian Bayi (AKB)</h3>
+    <canvas id="chartAKB"></canvas>
+    <p style="font-size:13px;opacity:.8">Satuan: kematian bayi per 1.000 kelahiran hidup (2022–2024).</p>
+  </div>
+  <div class="card">
+    <h3>Kasus DBD 2024</h3>
+    <canvas id="chartDBD"></canvas>
+  </div>
+</div>
+<div class="grid grid-2" style="margin-top:16px">
+  <div class="card">
+    <h3>Kasus Diare 2024</h3>
+    <canvas id="chartDiare"></canvas>
+  </div>
+  <div class="card">
+    <h3>Catatan</h3>
+    <p>Grafik-grafik di atas menggambarkan tren AKB serta distribusi kasus DBD dan diare per desa/kelurahan di wilayah kerja pada tahun 2024.</p>
+  </div>
+</div>
+
+</main>
+<footer>
+  <p>&copy; 2024 UPTD Puskesmas II Jembrana • Yeh Kuning, Kecamatan Jembrana</p>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
